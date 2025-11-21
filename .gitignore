@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Build
+bin/
+obj/
+
+# Rider
+.idea/
+
+# EF Core migrations history
+Migrations/
+
+# Archivo de configuración local
+appsettings.Development.json
